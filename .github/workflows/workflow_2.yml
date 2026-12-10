@@ -1,0 +1,9 @@
+name: workflow_2
+
+on: workflow_call
+
+jobs:
+  name:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "workflow_2"

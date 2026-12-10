@@ -1,0 +1,8 @@
+name: aufgabe21.yml
+on: [push]
+
+jobs:
+  aufgabe3:
+    uses: ./.github/workflows/workflow_1.yml
+  aufgabe4:
+    uses: ./.github/workflows/workflow_2.yml
