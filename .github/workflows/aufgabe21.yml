@@ -2,7 +2,7 @@ name: aufgabe21.yml
 on: [push]
 
 jobs:
-  aufgabe3:
+  workflow1:
     uses: ./.github/workflows/workflow_1.yml
-  aufgabe4:
+  workflow2:
     uses: ./.github/workflows/workflow_2.yml
