@@ -1,0 +1,15 @@
+name: aufgabe24.yml
+on: push
+
+jobs:
+  me:
+    name: Informationen ausgeben
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Workflow-Variablen anzeigen (via GitHub Context)
+        run: |
+          echo "Name des Repositories: ${{ github.repository }}"
+          echo "Name des aktuellen Branches: ${{ github.ref_name }}"
+          echo "Name des aktuellen Workflows: ${{ github.workflow }}"
+          echo "Name des aktuellen Jobs (ID): ${{ github.job }}"
