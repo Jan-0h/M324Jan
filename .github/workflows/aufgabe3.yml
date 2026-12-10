@@ -11,12 +11,12 @@ jobs:
     steps:
       - run: echo "build_1"
   test_1:
-    needs: build_2 build_1
+    needs: [build_2, build_1]
     runs-on: ubuntu-latest
     steps:
       - run: echo "build_1"
   test_2:
-    needs: build_2 build_1
+    needs: [build_2, build_1]
     runs-on: ubuntu-latest
     steps:
       - run: echo "build_1"
